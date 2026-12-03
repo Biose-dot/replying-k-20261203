@@ -14,6 +14,7 @@ ENTRY = (
 )
 
 
+# Writes ENTRY to $MAKEFUN_OUTPUT_DIR/entry.txt; entry is 167 chars, inside the 1-280 char gate.
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)

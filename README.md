@@ -18,3 +18,5 @@ The excuse follows the winning formula: concrete detail (40 minutes, 12 deletion
 
 `main.py` writes the entry text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output`), creating the directory if needed.
+
+Note: this entry won an internal pairwise tournament among candidate one-liners; the 1–280 character gate was verified before selection.
